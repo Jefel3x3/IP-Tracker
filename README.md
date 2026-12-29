@@ -1,6 +1,7 @@
 ## AVAILABLE ON
 
 * Termux
+* Windows
 
 ### TESTED ON
 
@@ -14,7 +15,7 @@
 
 ## FEATURES
 
-* [+] Real live location !
+* [+] Approximate location (city level, based on the ISP)
 * [+] Updated maintainence !
 * [+] Ip lookup
 * [+] Easy for Beginners !
@@ -24,26 +25,28 @@
 * `apt-get update -y`
 * `apt-get upgrade -y`
 * `pkg install python -y`
-* `pkg install python2 -y`
 * `pkg install git -y`
-* `pip install lolcat`
 * `pip install requests`
 * `git clone https://github.com/ASTRA053/IP-Tracker`
-* `cd $HOME`
-* `ls`
-* `cd ipdrone`
-* `ls`
-* `python ipdrone.py -v (your victim ip here)`
+* `cd IP-Tracker`
+* `python iptracker.py -v <ip address>`
+
+## INSTALLATION [Windows]
+
+Install Python and git, then run:
+
+* `pip install requests`
+* `git clone https://github.com/ASTRA053/IP-Tracker`
+* `cd IP-Tracker`
+* `python iptracker.py -v <ip address>`
 
 ```
-ex:- python ipdrone.py -v 127.0,0.1
-
-Hurray... you got his location with some more information
-
+ex:- python iptracker.py -v 8.8.8.8
 ```
 
-## USAGE OPTIONS [Termux]
+Only public IP addresses work. Private ones such as `127.0.0.1` or `192.168.x.x` have no location.
 
-__SCAN__ :
+## USAGE OPTIONS
 
-* From this option you can start tracking ip location
+* `-v <ip address>` : the IP address to look up (required)
+* `-h` : show help

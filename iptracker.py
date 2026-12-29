@@ -38,6 +38,9 @@ api = "http://ip-api.com/json/"
 try:
         data = requests.get(api+ip).json()
         sys.stdout.flush()
+        if data.get('status') != 'success':
+                print (red+"[~] Lookup failed for "+ip+": "+data.get('message', 'unknown error')+clear)
+                sys.exit(1)
         a = lgreen+bold+"[$]"
         b = cyan+bold+"[$]"
         print (a, "[Victim]:", data['query'])
@@ -57,11 +60,11 @@ try:
         print (b, "[Time zone]:", data['timezone'])
         print(red+"<--------------->"+red)
         print (a, "[Zip code]:", data['zip'])
-        print (" "+yellow)
+        print (clear)
 
 except KeyboardInterrupt:
-        print ('Terminating, Bye'+lgreen)
+        print ('Terminating, Bye'+clear)
         sys.exit(0)
 except requests.exceptions.ConnectionError as e:
         print (red+"[~]"+" check your internet connection!"+clear)
-sys.exit(1)
+        sys.exit(1)
