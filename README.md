@@ -27,7 +27,7 @@
 * `pkg install python -y`
 * `pkg install git -y`
 * `pip install requests`
-* `git clone https://github.com/ASTRA053/IP-Tracker`
+* `git clone https://github.com/Jefel3x3/IP-Tracker`
 * `cd IP-Tracker`
 * `python iptracker.py -v <ip address>`
 
@@ -36,7 +36,7 @@
 Install Python and git, then run:
 
 * `pip install requests`
-* `git clone https://github.com/ASTRA053/IP-Tracker`
+* `git clone https://github.com/Jefel3x3/IP-Tracker`
 * `cd IP-Tracker`
 * `python iptracker.py -v <ip address>`
 
